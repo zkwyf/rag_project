@@ -1,0 +1,17 @@
+pymilvus==2.6.1
+PyMuPDF==1.26.4
+pymysql==1.1.2
+
+pandas
+langchain-ollama==0.3.8
+langchain==0.3.27
+rank_bm25==0.2.2
+jieba==0.42.1
+milvus-model==0.2.12
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.8.0+cu126
+transformers==4.56.1
+sentence-transformers==5.1.0
+peft==0.17.1
+ragas==0.3.1

@@ -1,0 +1,1 @@
+{"faithfulness": 0.96, "answer_relevancy": 0.695730653018184, "context_precision": 0.9999999999, "context_recall": 1.0}

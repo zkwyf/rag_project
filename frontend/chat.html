@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG 聊天系统</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        #session-panel {
+            width: 250px;
+            background-color: #fff;
+            border-right: 1px solid #ddd;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+            overflow-y: auto;
+        }
+
+        #session-panel h2 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        #session-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+
+        #session-list li {
+            padding: 10px;
+            margin-bottom: 5px;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+            cursor: pointer;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        #session-list li.active {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        #session-list li:hover {
+            background-color: #e0e0e0;
+        }
+
+        #session-list li.active:hover {
+            background-color: #45a049;
+        }
+
+        #new-session-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #new-session-btn:hover {
+            background-color: #45a049;
+        }
+
+        #chat-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #chat-header {
+            padding: 15px;
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #current-session-info {
+            font-weight: bold;
+            color: #333;
+        }
+
+        #delete-session-btn {
+            padding: 5px 10px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        #delete-session-btn:hover {
+            background-color: #da190b;
+        }
+
+        #chat-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message {
+            max-width: 70%;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+            border-radius: 18px;
+            line-height: 1.5;
+            position: relative;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .user-message {
+            align-self: flex-end;
+            background-color: #4CAF50;
+            color: white;
+            border-bottom-right-radius: 5px;
+        }
+
+        .bot-message {
+            align-self: flex-start;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-bottom-left-radius: 5px;
+        }
+
+        #chat-input-area {
+            padding: 15px;
+            background-color: #fff;
+            border-top: 1px solid #ddd;
+            display: flex;
+        }
+
+        #message-input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            resize: none;
+            height: 60px;
+            box-sizing: border-box;
+        }
+
+        #send-button {
+            padding: 12px 20px;
+            margin-left: 10px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #send-button:hover {
+            background-color: #0b7dda;
+        }
+
+        #send-button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+
+        .typing-indicator {
+            align-self: flex-start;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 18px;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+            display: none;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 8px;
+            height: 16px;
+            background-color: #333;
+            margin-left: 2px;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="session-panel">
+    <h2>会话列表</h2>
+    <button id="new-session-btn">+ 新建会话</button>
+    <ul id="session-list">
+        <!-- 会话列表项将通过JS动态生成 -->
+    </ul>
+</div>
+
+<div id="chat-container">
+    <div id="chat-header">
+        <div id="current-session-info">当前会话: 无</div>
+        <button id="delete-session-btn" disabled>删除会话</button>
+    </div>
+
+    <div id="chat-messages">
+        <div class="typing-indicator" id="typing-indicator">
+            <span>正在思考中...</span>
+        </div>
+        <!-- 聊天消息将通过JS动态生成 -->
+    </div>
+
+    <div id="chat-input-area">
+        <textarea id="message-input" placeholder="输入消息..." disabled></textarea>
+        <button id="send-button" disabled>发送</button>
+    </div>
+</div>
+
+<script>
+    // 全局变量
+    let currentSessionId = null;
+    let isStreaming = false;
+    const API_BASE = 'http://127.0.0.1:8000';
+    // DOM 元素
+    const sessionListElement = document.getElementById('session-list');
+    const newSessionButton = document.getElementById('new-session-btn');
+    const deleteSessionButton = document.getElementById('delete-session-btn');
+    const chatMessagesElement = document.getElementById('chat-messages');
+    const messageInputElement = document.getElementById('message-input');
+    const sendButton = document.getElementById('send-button');
+    const currentSessionInfoElement = document.getElementById('current-session-info');
+    const typingIndicatorElement = document.getElementById('typing-indicator');
+
+    // --- 工具函数 ---
+
+    // 格式化时间戳为 HH:MM:SS
+    function formatTime(timestamp) {
+        const date = new Date(timestamp);
+        const hours = String(date.getHours()).padStart(2, '0');
+        const minutes = String(date.getMinutes()).padStart(2, '0');
+        const seconds = String(date.getSeconds()).padStart(2, '0');
+        return `${hours}:${minutes}:${seconds}`;
+    }
+
+    // 滚动聊天框到底部
+    function scrollToBottom() {
+        chatMessagesElement.scrollTop = chatMessagesElement.scrollHeight;
+    }
+
+    // 启用或禁用聊天输入
+    function toggleChatInput(isEnabled) {
+        messageInputElement.disabled = !isEnabled;
+        sendButton.disabled = !isEnabled || isStreaming;
+    }
+
+    // 更新当前会话显示信息
+    function updateCurrentSessionInfo() {
+        if (currentSessionId) {
+            const activeItem = document.querySelector(`#session-list li[data-session-id="${currentSessionId}"]`);
+            const title = activeItem ? activeItem.textContent : '未知会话';
+            currentSessionInfoElement.textContent = `当前会话: ${title}`;
+            deleteSessionButton.disabled = false;
+        } else {
+            currentSessionInfoElement.textContent = '当前会话: 无';
+            deleteSessionButton.disabled = true;
+        }
+    }
+
+    // --- API 请求函数 ---
+
+    // 获取会话列表
+    async function fetchSessionList() {
+        try {
+            const response = await fetch(`${API_BASE}/session_list`);
+            const sessions = await response.json();
+            renderSessionList(sessions);
+        } catch (error) {
+            console.error('获取会话列表失败:', error);
+        }
+    }
+
+    // 创建新会话
+    async function createNewSession() {
+        try {
+            const response = await fetch(`${API_BASE}/new_session`);
+            const data = await response.json();
+            const newSessionId = data.session_id;
+            await fetchSessionList(); // 重新获取列表以更新UI
+            switchToSession(newSessionId); // 自动切换到新会话
+        } catch (error) {
+            console.error('创建新会话失败:', error);
+        }
+    }
+
+    // 删除会话
+    async function deleteSession(sessionId) {
+        if (!confirm('确定要删除此会话吗？')) {
+            return;
+        }
+        try {
+            await fetch(`${API_BASE}/delete_session?session_id=${sessionId}`, { method: 'POST' });
+            if (currentSessionId === sessionId) {
+                currentSessionId = null;
+                chatMessagesElement.innerHTML = '';
+                chatMessagesElement.appendChild(typingIndicatorElement);
+                toggleChatInput(false);
+                updateCurrentSessionInfo();
+            }
+            await fetchSessionList(); // 重新获取列表以更新UI
+        } catch (error) {
+            console.error('删除会话失败:', error);
+        }
+    }
+
+    // 切换会话
+    async function switchToSession(sessionId) {
+        try {
+            // 更新UI状态
+            document.querySelectorAll('#session-list li').forEach(item => {
+                item.classList.remove('active');
+            });
+            const activeItem = document.querySelector(`#session-list li[data-session-id="${sessionId}"]`);
+            if (activeItem) {
+                activeItem.classList.add('active');
+            }
+
+            currentSessionId = sessionId;
+            toggleChatInput(true);
+            updateCurrentSessionInfo();
+
+            // 获取会话历史
+            const response = await fetch(`${API_BASE}/switch_session?session_id=${sessionId}`);
+            const history = await response.json();
+            renderChatHistory(history);
+        } catch (error) {
+            console.error('切换会话失败:', error);
+        }
+    }
+
+    // 发送聊天消息
+    async function sendChatMessage(message) {
+        if (!currentSessionId || isStreaming) return;
+
+        try {
+            isStreaming = true;
+            toggleChatInput(false);
+
+            // 在界面上显示用户消息
+            appendMessage('user', message);
+
+            // 显示"正在思考"指示器
+            typingIndicatorElement.style.display = 'block';
+            scrollToBottom();
+
+            // 准备流式响应的数据
+            const queryData = { query: message, session_id: currentSessionId };
+            let botMessageElement = null;
+            let botMessageContent = '';
+
+            // 发起 POST 请求到 /chat 端点
+            const response = await fetch(`${API_BASE}/chat`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(queryData)
+            });
+
+            if (!response.ok || !response.body) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+
+            const reader = response.body.getReader();
+            const decoder = new TextDecoder();
+
+            // 创建初始机器人消息元素
+            botMessageElement = appendMessage('bot', '');
+            botMessageElement.innerHTML = '<span class="cursor"></span>';
+
+            // 读取流式数据
+            while (true) {
+                const { done, value } = await reader.read();
+                if (done) break;
+
+                const chunk = decoder.decode(value, { stream: true });
+                // 处理流式数据 - 假设后端返回的是纯文本流
+                botMessageContent += chunk;
+                botMessageElement.innerHTML = botMessageContent + '<span class="cursor"></span>';
+                scrollToBottom();
+            }
+
+            // 流结束后移除光标
+            botMessageElement.innerHTML = botMessageContent;
+
+        } catch (error) {
+            console.error('发送消息或接收流时出错:', error);
+            appendMessage('bot', '抱歉，处理您的消息时出现了错误。');
+        } finally {
+            // 隐藏"正在思考"指示器
+            typingIndicatorElement.style.display = 'none';
+            isStreaming = false;
+            toggleChatInput(true);
+            scrollToBottom();
+        }
+    }
+
+    // --- UI 渲染函数 ---
+
+    // 渲染会话列表
+    function renderSessionList(sessions) {
+        sessionListElement.innerHTML = '';
+        // 为了让最新的会话在上面，我们反转数组
+        sessions.slice().reverse().forEach(session => {
+            const sessionId = session.session_id;
+            const sessionTitle = `会话 ${sessionId.substring(0, 8)}`;
+            const li = document.createElement('li');
+            li.textContent = sessionTitle;
+            li.dataset.sessionId = sessionId;
+            li.onclick = () => switchToSession(sessionId);
+            if (sessionId === currentSessionId) {
+                li.classList.add('active');
+            }
+            sessionListElement.appendChild(li);
+        });
+    }
+
+    // 渲染聊天历史
+    function renderChatHistory(history) {
+        chatMessagesElement.innerHTML = '';
+        chatMessagesElement.appendChild(typingIndicatorElement);
+        history.forEach(msg => {
+            appendMessage('user', msg.question);
+            appendMessage('bot', msg.answer);
+        });
+        scrollToBottom();
+    }
+
+    // 添加消息到聊天框
+    function appendMessage(sender, text) {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message');
+        messageDiv.classList.add(sender === 'user' ? 'user-message' : 'bot-message');
+
+        const timestampSpan = document.createElement('span');
+        timestampSpan.textContent = formatTime(Date.now());
+        timestampSpan.style.fontSize = '0.8em';
+        timestampSpan.style.opacity = '0.7';
+        timestampSpan.style.display = 'block';
+        timestampSpan.style.marginBottom = '5px';
+
+        messageDiv.appendChild(timestampSpan);
+
+        if (text) {
+            const contentSpan = document.createElement('span');
+            contentSpan.innerHTML = text;
+            messageDiv.appendChild(contentSpan);
+        }
+
+        chatMessagesElement.insertBefore(messageDiv, typingIndicatorElement);
+        scrollToBottom();
+        return messageDiv;
+    }
+
+    // --- 事件监听 ---
+
+    newSessionButton.addEventListener('click', createNewSession);
+
+    deleteSessionButton.addEventListener('click', () => {
+        if (currentSessionId) {
+            deleteSession(currentSessionId);
+        }
+    });
+
+    sendButton.addEventListener('click', () => {
+        const message = messageInputElement.value.trim();
+        if (message && !isStreaming) {
+            messageInputElement.value = '';
+            sendChatMessage(message);
+        }
+    });
+
+    messageInputElement.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault();
+            sendButton.click();
+        }
+    });
+
+    // --- 初始化 ---
+
+    // 页面加载完成后获取会话列表
+    window.onload = fetchSessionList;
+
+</script>
+
+</body>
+</html>

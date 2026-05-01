@@ -1,0 +1,9 @@
+
+CREATE TABLE `conversation` (`id` VARCHAR(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL Comment "id",
+`session_id` VARCHAR(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL,
+`question` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL,
+`answer` TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NULL,
+`create_time` DATETIME NOT NULL,
+`status` TINYINT(1) NOT NULL Comment "0：删除 1：正常",
+PRIMARY KEY (`id`)) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci ROW_FORMAT = Dynamic;
+SET FOREIGN_KEY_CHECKS = 1;

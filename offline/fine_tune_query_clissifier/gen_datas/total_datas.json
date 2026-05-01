@@ -1,0 +1,4038 @@
+[
+    {
+        "query": "什么是人工智能（AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是机器学习（ML）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是深度学习（DL）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是神经网络？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是监督学习？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是无监督学习？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是强化学习（RL）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自然语言处理（NLP）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是计算机视觉（CV）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是生成式人工智能（Generative AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是大型语言模型（LLM）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是Transformer模型？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是注意力机制（Attention Mechanism）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是GPT（Generative Pre-trained Transformer）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是BERT（Bidirectional Encoder Representations from Transformers）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是扩散模型（Diffusion Model）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是生成对抗网络（GAN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是卷积神经网络（CNN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是循环神经网络（RNN）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是长短期记忆网络（LSTM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是过拟合（Overfitting）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是欠拟合（Underfitting）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是正则化（Regularization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是梯度下降（Gradient Descent）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是反向传播（Backpropagation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是损失函数（Loss Function）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是激活函数（Activation Function）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是准确率（Accuracy）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是精确率（Precision）和召回率（Recall）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是F1分数（F1 Score）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是混淆矩阵（Confusion Matrix）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AUC-ROC曲线？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是交叉验证（Cross-Validation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是特征工程（Feature Engineering）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是数据标注（Data Labeling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是迁移学习（Transfer Learning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是微调（Fine-tuning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是提示工程（Prompt Engineering）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是思维链（Chain-of-Thought, CoT）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是检索增强生成（RAG）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是AI智能体（AI Agent）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是多模态人工智能（Multimodal AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是具身人工智能（Embodied AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是可解释人工智能（XAI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是联邦学习（Federated Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI伦理（AI Ethics）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是算法偏见（Algorithmic Bias）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI对齐（AI Alignment）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI安全（AI Safety）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AGI（通用人工智能）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是ASI（超级人工智能）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是奇点（Singularity）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图灵测试（Turing Test）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是中文房间（Chinese Room）思想实验？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是符号主义AI（Symbolic AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是连接主义AI（Connectionist AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是行为主义AI（Behaviorist AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是专家系统（Expert System）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是知识图谱（Knowledge Graph）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是贝叶斯网络（Bayesian Network）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是支持向量机（SVM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是决策树（Decision Tree）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是随机森林（Random Forest）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是K-近邻算法（K-NN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是K-均值聚类（K-Means Clustering）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是主成分分析（PCA）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是降维（Dimensionality Reduction）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是异常检测（Anomaly Detection）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是推荐系统（Recommendation System）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是语音识别（Speech Recognition）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本到语音（TTS）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是机器翻译（Machine Translation）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是情感分析（Sentiment Analysis）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是命名实体识别（NER）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是词嵌入（Word Embedding）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是Word2Vec？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是GloVe？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是ELMo？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是自编码器（Autoencoder）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是变分自编码器（VAE）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是归一化（Normalization）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是批量归一化（Batch Normalization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是丢弃法（Dropout）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是优化器（Optimizer）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是随机梯度下降（SGD）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Adam优化器？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是学习率（Learning Rate）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是学习率调度（Learning Rate Scheduling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是早停（Early Stopping）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是数据增强（Data Augmentation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自监督学习（Self-Supervised Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是半监督学习（Semi-Supervised Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是对比学习（Contrastive Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是元学习（Meta-Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是小样本学习（Few-Shot Learning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是零样本学习（Zero-Shot Learning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是一次性学习（One-Shot Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是多任务学习（Multi-Task Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是集成学习（Ensemble Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Bagging？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Boosting？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AdaBoost？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是XGBoost？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是LightGBM？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是CatBoost？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是生成模型（Generative Model）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是判别模型（Discriminative Model）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是参数（Parameters）和超参数（Hyperparameters）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是模型部署（Model Deployment）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模型服务（Model Serving）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是MLOps（机器学习运维）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI基础设施（AI Infrastructure）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是GPU加速计算？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是TPU（张量处理单元）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是CUDA？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是张量（Tensor）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是计算图（Computational Graph）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自动微分（Automatic Differentiation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是PyTorch？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是TensorFlow？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Keras？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Scikit-learn？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是JAX？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Hugging Face？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是LangChain？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是LlamaIndex？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是OpenAI？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是ChatGPT？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是DALL-E？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Midjourney？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Stable Diffusion？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Sora？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AlphaGo？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AlphaFold？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自动驾驶（Autonomous Driving）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是机器人过程自动化（RPA）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI芯片？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是边缘AI（Edge AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI即服务（AIaaS）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI民主化（Democratization of AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是数据挖掘（Data Mining）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是大数据（Big Data）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是数据科学（Data Science）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是特征选择（Feature Selection）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是特征提取（Feature Extraction）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是特征缩放（Feature Scaling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是独热编码（One-Hot Encoding）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是标签编码（Label Encoding）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是标准化（Standardization）和归一化（Normalization）的区别？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是协方差（Covariance）和相关性（Correlation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是假设检验（Hypothesis Testing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是P值（P-value）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是A/B测试？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是统计显著性（Statistical Significance）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是偏差-方差权衡（Bias-Variance Tradeoff）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是最大似然估计（Maximum Likelihood Estimation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是最大后验估计（Maximum A Posteriori Estimation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是期望最大化算法（EM Algorithm）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是马尔可夫链（Markov Chain）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是隐马尔可夫模型（HMM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是条件随机场（CRF）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图神经网络（GNN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图卷积网络（GCN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是知识蒸馏（Knowledge Distillation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模型压缩（Model Compression）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是量化（Quantization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是剪枝（Pruning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是神经架构搜索（NAS）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自动机器学习（AutoML）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是超参数优化（Hyperparameter Optimization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是网格搜索（Grid Search）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是随机搜索（Random Search）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是贝叶斯优化（Bayesian Optimization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是遗传算法（Genetic Algorithm）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是粒子群优化（Particle Swarm Optimization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模拟退火（Simulated Annealing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是蚁群算法（Ant Colony Optimization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Q学习（Q-Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是深度Q网络（DQN）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是策略梯度（Policy Gradient）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是演员-评论家算法（Actor-Critic）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是近端策略优化（PPO）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模仿学习（Imitation Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是逆强化学习（Inverse Reinforcement Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是多臂赌博机问题（Multi-Armed Bandit）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是上下文赌博机（Contextual Bandit）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是探索与利用权衡（Exploration-Exploitation Tradeoff）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是蒙特卡洛方法（Monte Carlo Method）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是时序差分学习（Temporal Difference Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是马尔可夫决策过程（MDP）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是部分可观测马尔可夫决策过程（POMDP）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是值函数（Value Function）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是状态-动作值函数（Q-Function）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是策略（Policy）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是奖励函数（Reward Function）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是折扣因子（Discount Factor）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是轨迹（Trajectory）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是回合（Episode）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是环境（Environment）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是智能体（Agent）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是观察（Observation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是动作空间（Action Space）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是状态空间（State Space）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模仿学习（Imitation Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是课程学习（Curriculum Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是分层强化学习（Hierarchical Reinforcement Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是多智能体强化学习（Multi-Agent Reinforcement Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是元强化学习（Meta-Reinforcement Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是好奇心驱动探索（Curiosity-Driven Exploration）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是内在动机（Intrinsic Motivation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是世界模型（World Models）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模型预测控制（MPC）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模仿学习（Imitation Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是行为克隆（Behavioral Cloning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是生成式预训练（Generative Pre-training）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是对比预训练（Contrastive Pre-training）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是掩码语言建模（Masked Language Modeling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是因果语言建模（Causal Language Modeling）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是序列到序列模型（Seq2Seq）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是编码器-解码器架构（Encoder-Decoder Architecture）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是自回归模型（Autoregressive Model）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是双向模型（Bidirectional Model）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是预训练（Pre-training）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是微调（Fine-tuning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是指令微调（Instruction Tuning）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是人类反馈强化学习（RLHF）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是直接偏好优化（DPO）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是思维树（Tree of Thoughts）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是程序辅助语言模型（PAL）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是ReAct（Reasoning + Acting）框架？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是工具增强语言模型（Tool-Augmented Language Models）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI生成内容（AIGC）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是深度伪造（Deepfake）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI绘画？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI音乐生成？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI代码生成？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Copilot？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI for Science？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI辅助药物发现（AIDD）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI医疗影像？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI教育？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI金融（FinTech）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI农业？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI制造业？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI安防？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI内容审核？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI客服 chatbot？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是虚拟助手（Virtual Assistant）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是智能音箱（Smart Speaker）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是人脸识别（Face Recognition）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是物体检测（Object Detection）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图像分割（Image Segmentation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是实例分割（Instance Segmentation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是语义分割（Semantic Segmentation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是姿态估计（Pose Estimation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是光学字符识别（OCR）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图像超分辨率（Image Super-Resolution）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图像去噪（Image Denoising）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是风格迁移（Style Transfer）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是图像生成（Image Generation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本生成（Text Generation）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是代码生成（Code Generation）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是摘要生成（Summarization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是问答系统（Question Answering）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是对话系统（Dialogue System）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是聊天机器人（Chatbot）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是知识库问答（KBQA）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是阅读理解（Reading Comprehension）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是文本分类（Text Classification）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是主题建模（Topic Modeling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本相似度（Text Similarity）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本聚类（Text Clustering）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是关键词提取（Keyword Extraction）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本摘要（Text Summarization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是机器阅读理解（MRC）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文本蕴含（Textual Entailment）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是语义角色标注（Semantic Role Labeling）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是共指消解（Coreference Resolution）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是依存句法分析（Dependency Parsing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是成分句法分析（Constituency Parsing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是词性标注（Part-of-Speech Tagging）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是分词（Tokenization）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是词干提取（Stemming）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是词形还原（Lemmatization）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是停用词（Stop Words）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是N-gram？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是TF-IDF？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是词袋模型（Bag of Words）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是句向量（Sentence Embedding）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是文档向量（Document Embedding）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是Sentence-BERT？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是Doc2Vec？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是Universal Sentence Encoder？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是InstructGPT？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是ChatGPT的插件系统？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是GPT-4的视觉能力？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是多模态大语言模型（MLLM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是视觉语言模型（VLM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是语音语言模型（SLM）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是具身多模态语言模型（Embodied Multimodal Language Model）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI系统的鲁棒性（Robustness）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI系统的公平性（Fairness）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI系统的透明度（Transparency）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI系统的可问责性（Accountability）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI系统的隐私保护（Privacy）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是差分隐私（Differential Privacy）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是同态加密（Homomorphic Encryption）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是联邦学习（Federated Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模型窃取攻击（Model Stealing Attack）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是对抗样本（Adversarial Examples）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是后门攻击（Backdoor Attack）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是数据投毒（Data Poisoning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是成员推断攻击（Membership Inference Attack）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是模型 inversion 攻击（Model Inversion Attack）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI治理（AI Governance）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI法规（AI Regulation）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI标准（AI Standards）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是负责任AI（Responsible AI）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI for Good？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI可持续发展目标？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与气候变化？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与生物多样性保护？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与公共卫生？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与贫困缓解？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与教育公平？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与数字鸿沟？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与就业影响？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与经济增长？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与社会正义？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与人权？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与军事应用（AI in Military）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是自主武器系统（Lethal Autonomous Weapons）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI军备竞赛？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与国家安全？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与全球治理？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与地缘政治？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与知识产权？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与版权问题？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI生成内容的版权归属？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与数据所有权？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与算法透明度？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与算法问责制？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与消费者保护？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与产品责任？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与保险？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与法律科技（LegalTech）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与司法系统？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是预测性警务（Predictive Policing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与智慧城市？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与物联网（AIoT）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与区块链？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与元宇宙？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是AI与量子计算？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是量子机器学习（Quantum Machine Learning）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是神经形态计算（Neuromorphic Computing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是类脑计算（Brain-Inspired Computing）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是脉冲神经网络（Spiking Neural Networks）？",
+        "label": "通用知识"
+    },
+    {
+        "query": "什么是",
+        "label": "通用知识"
+    },
+    {
+        "query": "LangChain向量存储的基本使用方法是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何创建Document文档对象？Document对象需要哪些参数？",
+        "label": "特定知识"
+    },
+    {
+        "query": "page_content和metadata在Document中分别代表什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何使用Chroma.from_documents方法创建向量存储？",
+        "label": "特定知识"
+    },
+    {
+        "query": "similarity_search方法的作用是什么？参数k代表什么含义？",
+        "label": "特定知识"
+    },
+    {
+        "query": "embedding_model.get_model()返回的是什么类型的模型？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何从向量数据库中检索与特定查询相似的文档？",
+        "label": "特定知识"
+    },
+    {
+        "query": "metadata中的source和category字段有什么用途？",
+        "label": "特定知识"
+    },
+    {
+        "query": "完整的RAG流程包含哪些步骤？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何加载已存在的向量数据库？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ChatPromptTemplate在RAG流程中起什么作用？",
+        "label": "特定知识"
+    },
+    {
+        "query": "StrOutputParser是用来做什么的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "embedding_model和chat_model有什么区别和联系？",
+        "label": "特定知识"
+    },
+    {
+        "query": "这段代码示例中展示了哪些宠物相关的文档内容？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何自定义metadata来更好地组织和管理文档？",
+        "label": "特定知识"
+    },
+    {
+        "query": "similarity_search返回的结果包含哪些信息？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在创建向量存储时，embedding模型的作用是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何调整k值来控制检索结果的数量？",
+        "label": "特定知识"
+    },
+    {
+        "query": "这段代码中import了哪些必要的库和模块？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RAG流程中如何将检索到的文档内容用于生成回答？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是大语言模型（LLM）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM的核心能力有哪些？",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型发展的三个阶段分别是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型的数学定义是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM的参数规模通常有多大？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是LLM的泛化能力？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是LLM的涌现能力？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM的上下文学习能力是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型（LM）的通俗理解是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "目前有哪些典型的大语言模型代表？",
+        "label": "特定知识"
+    },
+    {
+        "query": "第三阶段大模型的特点是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "AIGC时代的大模型有哪些特征？",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型的目标是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM能够处理哪些类型的自然语言任务？",
+        "label": "特定知识"
+    },
+    {
+        "query": "大语言模型与传统语言模型的主要区别是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么是自监督训练目标？",
+        "label": "特定知识"
+    },
+    {
+        "query": "Transformer架构在语言模型发展中起到了什么作用？",
+        "label": "特定知识"
+    },
+    {
+        "query": "Pre-training和Fine-tuning范式是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "模型参数规模的增长带来了哪些变化？",
+        "label": "特定知识"
+    },
+    {
+        "query": "大语言模型如何实现与人类交互的对齐？",
+        "label": "特定知识"
+    },
+    {
+        "query": "自回归语言模型（如GPT）的概率分解公式及其含义",
+        "label": "特定知识"
+    },
+    {
+        "query": "掩码语言模型（如BERT）的概率公式及其与自回归模型的区别",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型的基本定义：计算句子概率P(S)的能力",
+        "label": "特定知识"
+    },
+    {
+        "query": "基于计数的简单语言模型方法的局限性",
+        "label": "特定知识"
+    },
+    {
+        "query": "使用链式法则计算句子概率的原理",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型从文本生成角度的定义",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型发展的四个历史阶段",
+        "label": "特定知识"
+    },
+    {
+        "query": "N-gram语言模型的基本原理和统计方法",
+        "label": "特定知识"
+    },
+    {
+        "query": "Bigram模型的具体计算和预测过程",
+        "label": "特定知识"
+    },
+    {
+        "query": "Trigram模型与Bigram模型的区别",
+        "label": "特定知识"
+    },
+    {
+        "query": "语言模型词典V的概念和作用",
+        "label": "特定知识"
+    },
+    {
+        "query": "条件概率在语言模型中的应用",
+        "label": "特定知识"
+    },
+    {
+        "query": "数据稀疏性问题及其解决方案",
+        "label": "特定知识"
+    },
+    {
+        "query": "神经网络语言模型相比统计模型的优势",
+        "label": "特定知识"
+    },
+    {
+        "query": "Transformer预训练语言模型的特点",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM时代的起始标志和特点",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-2和ROUGE-L的评估结果分别是什么？它们的r、p、f值各是多少？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE与BLEU的主要区别有哪些？它们在侧重点和应用场景上有何不同？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BLEU和ROUGE分别更关注精确率还是召回率？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BLEU和ROUGE各自主要用于什么应用场景？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BERT SCORE是什么？它的流行时段是什么时候？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BERT SCORE的工作原理是什么？它相比BLEU和ROUGE有什么优势？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何使用Python计算BERT SCORE？需要安装什么库？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在计算BERT SCORE时，model_type参数默认是什么？如何针对中文优化？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BERT SCORE的精确率(P)、召回率(R)和F1值是如何计算的？公式是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在BERT SCORE的计算公式中，m和n分别代表什么？max S_ij是什么意思？",
+        "label": "特定知识"
+    },
+    {
+        "query": "示例代码中的references和candidates分别包含哪些文本？",
+        "label": "特定知识"
+    },
+    {
+        "query": "示例代码运行后的精确率、召回率和F1值结果各是多少？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何解释示例代码中两个候选文本的BERT SCORE结果差异？",
+        "label": "特定知识"
+    },
+    {
+        "query": "BERT SCORE基于什么模型产生token向量？计算相似度的方法是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在计算BERT SCORE时，如何设置lang参数？支持哪些语言？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码（RoPE）的数学公式是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE中的旋转因子θ是如何计算的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码的工作原理是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE如何将位置信息编码到QK向量中？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE相比其他位置编码方法有哪些优势？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE的主要劣势是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码支持长度外推性吗？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE在计算时如何保持向量模长不变？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码的计算开销为什么比其他方法高？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE的典型应用模型有哪些？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转公式中的m和n分别代表什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE的位置编码类型是绝对还是相对？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码的可学习性如何？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE的实现复杂度属于什么级别？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码的几何推导过程是怎样的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE如何影响QK点积的计算？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转位置编码的参数量是多少？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE与其他位置编码方法在长度外推性上的对比如何？",
+        "label": "特定知识"
+    },
+    {
+        "query": "旋转公式中的x向量代表什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "RoPE在LLaMA和Deepseek模型中的应用情况如何？",
+        "label": "特定知识"
+    },
+    {
+        "query": "improve_joke函数的作用是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "check_joke函数的判断条件有哪些？",
+        "label": "特定知识"
+    },
+    {
+        "query": "final_agent函数中集成了什么工具？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流中包含哪些节点？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流的执行流程是怎样的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何判断笑话是否需要重新生成？",
+        "label": "特定知识"
+    },
+    {
+        "query": "final_agent的提示词模板是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流执行时需要提供哪些输入参数？",
+        "label": "特定知识"
+    },
+    {
+        "query": "graph.get_graph().draw_mermaid_png()的作用是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流执行结果的输出包含哪些字段？",
+        "label": "特定知识"
+    },
+    {
+        "query": "create_react_agent函数的作用是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "conditional_edges在什么条件下会跳转到不同的节点？",
+        "label": "特定知识"
+    },
+    {
+        "query": "improve_joke函数是如何改进笑话的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "final_agent是如何使用时间工具的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流执行时的debug模式有什么作用？",
+        "label": "特定知识"
+    },
+    {
+        "query": "StateGraph是如何构建工作流的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "工作流中各个节点的执行顺序是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何保存工作流的可视化图？",
+        "label": "特定知识"
+    },
+    {
+        "query": "llm.invoke方法的输入和输出格式是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "agent.invoke方法需要什么参数？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何创建JSON输出解析器？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LangChain中如何设计包含JSON格式要求的提示词？",
+        "label": "特定知识"
+    },
+    {
+        "query": "JsonOutputParser解析器有哪些功能？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何创建一个情感分析链？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何构建文本摘要生成器？",
+        "label": "特定知识"
+    },
+    {
+        "query": "智能客服JSON响应的模板应该如何设计？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何调用链并获取结构化输出？",
+        "label": "特定知识"
+    },
+    {
+        "query": "提示词设计的原则有哪些？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何创建处理链（prompt | llm | parser）？",
+        "label": "特定知识"
+    },
+    {
+        "query": "JsonOutputParser如何处理格式错误？",
+        "label": "特定知识"
+    },
+    {
+        "query": "情感分析链的模板结构是怎样的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "摘要生成链如何控制摘要长度？",
+        "label": "特定知识"
+    },
+    {
+        "query": "智能客服JSON响应包含哪些字段？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何设置固定返回的source字段？",
+        "label": "特定知识"
+    },
+    {
+        "query": "chain.invoke方法如何使用？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何从解析后的响应中提取具体字段？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ChatPromptTemplate.from_messages和from_template有什么区别？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何为摘要生成器设置最大字数限制？",
+        "label": "特定知识"
+    },
+    {
+        "query": "智能客服的问题分类有哪些类型？",
+        "label": "特定知识"
+    },
+    {
+        "query": "什么情况下requires_human字段应该设置为true？",
+        "label": "特定知识"
+    },
+    {
+        "query": "LLM向量相似度评估是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何使用embedding LLM计算文本相似度？",
+        "label": "特定知识"
+    },
+    {
+        "query": "代码中的embedding_model.get_model()是做什么的？",
+        "label": "特定知识"
+    },
+    {
+        "query": "model.embed_query()和model.embed_documents()有什么区别？",
+        "label": "特定知识"
+    },
+    {
+        "query": "余弦相似度的计算公式是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "这段代码的输出结果说明了什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "为什么'我喜欢自然语言'和'我爱自然语言学习'的相似度比'我不爱自然语言'更高？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何安装和使用major.models_manager？",
+        "label": "特定知识"
+    },
+    {
+        "query": "这段代码适用于哪些类型的文本相似度计算？",
+        "label": "特定知识"
+    },
+    {
+        "query": "余弦相似度的取值范围是多少？什么值表示相似度最高？",
+        "label": "特定知识"
+    },
+    {
+        "query": "除了余弦相似度，还有哪些文本相似度计算方法？",
+        "label": "特定知识"
+    },
+    {
+        "query": "embedding LLM生成的向量有什么特点？",
+        "label": "特定知识"
+    },
+    {
+        "query": "这段代码中的reference和candidates分别代表什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何修改代码来计算多个参考句子与候选句子的相似度？",
+        "label": "特定知识"
+    },
+    {
+        "query": "embedding_model需要预先训练好吗？在哪里可以获取这样的模型？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE是什么的缩写？全称是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE主要用于什么领域的评估？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE流行的主要时间段是什么时候？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE与BLEU相比有什么主要区别？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-N公式中的分母是什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-L中的L代表什么含义？",
+        "label": "特定知识"
+    },
+    {
+        "query": "最长公共子序列（LCS）有什么特点？是否要求连续？",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何计算ROUGE-L的值？请举例说明",
+        "label": "特定知识"
+    },
+    {
+        "query": "如何使用Python的rouge库计算ROUGE分数？",
+        "label": "特定知识"
+    },
+    {
+        "query": "rouge.get_scores()函数返回的结果包含哪些ROUGE指标？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-1、ROUGE-2和ROUGE-L分别代表什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在ROUGE计算结果中，'r'、'p'、'f'分别表示什么？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-N中的N可以取哪些值？",
+        "label": "特定知识"
+    },
+    {
+        "query": "除了ROUGE-N和ROUGE-L，还有哪些ROUGE的演化版本？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE评估方法主要关注的是召回率还是精确率？",
+        "label": "特定知识"
+    },
+    {
+        "query": "在给出的代码示例中，reference和candidate的文本格式有什么要求？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE计算时输入文本需要先进行分词吗？",
+        "label": "特定知识"
+    },
+    {
+        "query": "最长公共子序列的长度如何确定？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE-L的分母为什么是参考序列的长度？",
+        "label": "特定知识"
+    },
+    {
+        "query": "ROUGE主要适用于哪种类型的文本生成任务评估？",
+        "label": "特定知识"
+    },
+    {
+        "query": "今天天气怎么样？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你叫什么名字？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢什么颜色？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在看什么电影？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的食物是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "周末有什么计划？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得人工智能怎么样？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢旅行吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么有趣的事情发生？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你平时喜欢做什么运动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天过得怎么样？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢听什么类型的音乐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在读什么书？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你的家乡是哪里？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天午餐吃了什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得学习外语难吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢夏天还是冬天？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么好看的电视剧推荐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你的兴趣爱好是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天工作/学习忙吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢猫还是狗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的发现？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得幸福是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢早起还是晚睡？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要学习的新技能？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的季节是哪个？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天心情怎么样？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢喝茶还是咖啡？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么让你开心的事情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得朋友最重要的是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢在家做饭还是外出就餐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么烦恼吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的城市是哪里？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么特别的安排？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看小说还是非虚构类书籍？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在关注什么新闻？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你的梦想是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢雨天还是晴天？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的爱好？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是成功？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢独自一人还是和朋友在一起？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要改变的习惯？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的节日是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天遇到了什么有趣的人？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看什么类型的电影？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情努力？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得时间过得快吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢甜食还是咸食？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的目标？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的动物是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天学到了什么新知识？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢爬山还是游泳？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么让你感动的事情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得健康的生活方式是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看日出还是日落？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要尝试的新事物？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的作家是谁？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么收获？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢安静还是热闹？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在听什么歌？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是真正的友谊？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢中餐还是西餐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么让你困惑的事情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的运动是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么有趣的事情发生？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢城市生活还是乡村生活？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到自豪？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是爱？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看喜剧还是悲剧？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要去的地方？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的歌手或乐队是谁？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么需要帮助的吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢冬天滑雪还是夏天游泳？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在思考什么问题？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是勇气？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢在家休息还是外出活动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的感悟？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的电影是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么计划？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看书还是看电影？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感恩？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是智慧？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢甜点还是水果？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要分享的经历？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的游戏是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么好消息？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢白天还是夜晚？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在学什么新东西？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是美丽？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢面食还是米饭？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么让你惊讶的事情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的科目是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么挑战？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢春天还是秋天？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情担心？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是公平？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢喝汤还是吃沙拉？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的习惯？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的数字是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么期待？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看体育比赛还是参与运动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情兴奋？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是自由？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢热饮还是冷饮？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要改善的地方？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的名言是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么遗憾？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看星星还是看云？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情努力练习？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是责任？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃辣吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的认识？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的玩具是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么进步？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看纪录片还是综艺节目？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到好奇？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是诚实？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃海鲜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要实现的愿望？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的植物是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么困难？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看漫画还是动画？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到满足？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是耐心？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃火锅吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的想法？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的交通工具是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么惊喜？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看新闻还是娱乐节目？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情做准备？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是尊重？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃巧克力吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要感谢的人？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的品牌是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么决定？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看恐怖片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到紧张？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是宽容？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃冰淇淋吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的体验？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的应用程序是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么学习？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看科幻片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情庆祝？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是善良？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃披萨吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么想要放弃的事情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的网站是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么创造？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看爱情片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情祈祷？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是忠诚？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃寿司吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的朋友？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的商店是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么放松？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看动作片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情犹豫？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是谦虚？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃汉堡吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的技能？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的公园是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么冒险？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看悬疑片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情努力坚持？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是乐观？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃烧烤吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的收藏？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的餐厅是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么发现？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看历史片吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到欣慰？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是坚持？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃沙拉吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的梦想？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的博物馆是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么改变？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看音乐剧吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到自豪？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是感恩？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃意大利面吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的希望？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的海滩是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么成就？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看芭蕾舞吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到快乐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是同情？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃墨西哥菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的灵感？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的山脉是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么教训？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看歌剧吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到激动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是正义？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃印度菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的计划？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的湖泊是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么反思？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看话剧吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到平静？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是和平？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃泰国菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的开始？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的河流是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么感恩？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看魔术表演吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到期待？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是希望？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃法国菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的机会？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的岛屿是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么美好？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看马戏表演吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到幸运？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是信念？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃中国菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的挑战？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的沙漠是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么快乐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看烟火表演吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到满足？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是梦想？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃日本菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的收获？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的森林是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么成长？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看灯光秀吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到欣慰？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是成长？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃韩国菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的理解？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的草原是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么进步？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看水族馆表演吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到自豪？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是学习？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃越南菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的视角？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的峡谷是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么突破？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看动物园表演吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到高兴？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是探索？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃中东菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的方法？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的瀑布是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么创新？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看植物园吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到惊喜？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是创造？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃地中海菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的工具？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的火山是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么合作？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看天文馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到鼓舞？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是合作？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃加勒比菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的资源？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的冰川是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么帮助？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看科技馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到振奋？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是帮助？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃非洲菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的知识？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的珊瑚礁是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么支持？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看艺术馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到温暖？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是支持？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃南美菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的观点？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的湿地是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么鼓励？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看历史博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到安心？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是鼓励？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃澳洲菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的信念？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的洞穴是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么启发？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看自然博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到坚定？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是启发？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃波兰菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的价值观？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的悬崖是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么灵感？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看军事博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到清晰？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是灵感？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃俄罗斯菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的原则？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的沙丘是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么洞察？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看航空博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到明朗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是洞察？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃德国菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的态度？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的温泉是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么领悟？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看汽车博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到轻松？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是领悟？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃西班牙菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的行为？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的极光是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么决定？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看火车博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到自由？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是决定？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃希腊菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的选择？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的星空是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么行动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看船舶博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到勇敢？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是行动？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃土耳其菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的方向？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的彩虹是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么尝试？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看邮票博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到坚强？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是尝试？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃摩洛哥菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的路径？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的月亮是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么体验？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看钱币博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到自信？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是体验？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃巴西菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的旅程？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的太阳是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么感受？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看玩具博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到平静？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是感受？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃阿根廷菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的风景？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的风是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么思考？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看服装博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到和谐？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是思考？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃秘鲁菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的声音？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的雨是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么疑问？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看家具博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到平衡？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是疑问？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃智利菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的气味？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的雪是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么答案？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看乐器博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到完整？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是答案？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃哥伦比亚菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的味道？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的雾是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么问题？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看陶瓷博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到充实？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是问题？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃委内瑞拉菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的触感？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的霜是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么解决方案？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看玻璃博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到活力？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是解决方案？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃古巴菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的温度？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的露是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么策略？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看珠宝博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到生机？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是策略？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃波多黎各菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的光线？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的冰是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么方法？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看钟表博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到繁荣？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是方法？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃多米尼加菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的色彩？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的雷是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么技巧？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看相机博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到富足？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是技巧？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃海地菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的形状？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的电是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么工具？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看电话博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到丰收？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是工具？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃牙买加菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的纹理？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的云是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么资源？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看无线电博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到成就？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是资源？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃巴哈马菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的材料？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的霞是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么信息？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看电视博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到进步？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是信息？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃巴巴多斯菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的模式？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的虹是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么数据？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看计算机博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到发展？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是数据？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃特立尼达菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的结构？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的晕是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么分析？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看互联网博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到提升？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是分析？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃圭亚那菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的系统？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最喜欢的华是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么评估？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看机器人博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到优化？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是评估？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃苏里南菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的流程？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最美的记忆是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么反馈？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看人工智能博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到完善？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是反馈？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃伯利兹菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的规则？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最珍贵的物品是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么改进？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看虚拟现实博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到成熟？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是改进？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃哥斯达黎加菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的标准？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最难忘的旅行是哪里？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么优化？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看太空博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到稳定？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是优化？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃巴拿马菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的指标？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最自豪的成就是什么？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么创新？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看海洋博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到可靠？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是创新？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃尼加拉瓜菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的证据？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最感激的人是谁？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么发明？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看地质博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到有效？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是发明？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃洪都拉斯菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的事实？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最想见的人是谁？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么创造？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢看化石博物馆吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近在为什么事情感到有力？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你觉得什么是创造？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你喜欢吃萨尔瓦多菜吗？",
+        "label": "闲聊"
+    },
+    {
+        "query": "最近有什么新的理论？",
+        "label": "闲聊"
+    },
+    {
+        "query": "你最想去的国家是哪里？",
+        "label": "闲聊"
+    },
+    {
+        "query": "今天有什么设计？",
+        "label": "闲聊"
+    }
+]
