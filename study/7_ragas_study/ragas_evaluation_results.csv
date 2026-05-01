@@ -1,3 +1,0 @@
-,user_input,retrieved_contexts,response,reference,semantic_similarity,answer_relevancy
-0,什么是机器学习?,"['机器学习是人工智能的一个分支', '机器学习让计算机从数据中学习']",机器学习是让计算机从数据中学习模式的技术,机器学习是AI的分支，通过算法从数据学习,0.7306304945558294,0.8071688490652423
-1,Python 的特点是什么?,"['Python 是一种高级编程语言', 'Python 以简洁易读著称']",Python 简洁易读且拥有丰富的库,Python 以简洁语法和强大生态著称,0.8653279088173977,0.6148438834516262
